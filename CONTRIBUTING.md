@@ -8,7 +8,7 @@ Participation follows [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), including its pr
 
 ## Propose a change
 
-Check existing [issues](https://github.com/mbianchidev/engineering-interviews/issues) before reporting a non-sensitive bug or proposing a feature. Include reproduction steps and expected behavior. Use synthetic responses and examples, never private interview material, credentials, or real personal data.
+Check existing [issues](https://github.com/synctune-edu/engineering-interviews/issues) before reporting a non-sensitive bug or proposing a feature. Include reproduction steps and expected behavior. Use synthetic responses and examples, never private interview material, credentials, or real personal data.
 
 Report vulnerabilities through [SECURITY.md](SECURITY.md), not public issues or pull requests. For accessibility barriers and UI verification expectations, see [ACCESSIBILITY.md](ACCESSIBILITY.md).
 

@@ -22,7 +22,7 @@ export default function RootLayout({
         <main id="main-content" className="main-content" tabIndex={-1}>{children}</main>
         <footer className="site-footer page-width">
           <p>Question-first. No answer keys. Just your reasoning.</p>
-          <a href="https://github.com/mbianchidev/engineering-interviews">View on GitHub</a>
+          <a href="https://github.com/synctune-edu/engineering-interviews">View on GitHub</a>
         </footer>
       </body>
     </html>

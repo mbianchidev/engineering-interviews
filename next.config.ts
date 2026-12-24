@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const isProduction = process.env.NODE_ENV === 'production';
-const isGitHubPages = process.env.GITHUB_ACTIONS === 'true' || process.env.DEPLOY_ENV === 'github-pages';
+const isGitHubPages = process.env.GITHUB_ACTIONS === 'true';
 
 const nextConfig: NextConfig = {
   // Always use static export for production builds or GitHub Pages deployments
@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: isGitHubPages ? '/engineering-interviews' : '',
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? '',
 };
 
 export default nextConfig;

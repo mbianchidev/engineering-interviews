@@ -2,16 +2,16 @@
 
 # Engineering interviews
 
-[![Validate website](https://github.com/mbianchidev/engineering-interviews/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mbianchidev/engineering-interviews/actions/workflows/ci.yml)
-[Website](https://mbianchidev.github.io/engineering-interviews/) | [Documentation](docs/README.md) | [Issues](https://github.com/mbianchidev/engineering-interviews/issues)
+[![Validate website](https://github.com/synctune-edu/engineering-interviews/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/synctune-edu/engineering-interviews/actions/workflows/ci.yml)
+[Website](https://engineering-interviews.synctune.it/) | [Documentation](docs/README.md) | [Issues](https://github.com/synctune-edu/engineering-interviews/issues)
 
-[![An active practice round with a technical question, response editor, round progress, and next-question controls](docs/images/practice.png)](https://mbianchidev.github.io/engineering-interviews/practice)
+[![An active practice round with a technical question, response editor, round progress, and next-question controls](docs/images/practice.png)](https://engineering-interviews.synctune.it/practice)
 
 *The current practice website, shown with a synthetic example response.*
 
 Practice explaining engineering decisions, not memorizing answer keys. Engineering interviews is a static website for candidates rehearsing their reasoning and interviewers preparing a question set, covering fundamentals, software engineering, system design, coding, observability, SRE, and platform engineering.
 
-**[Open the practice website](https://mbianchidev.github.io/engineering-interviews/)** to browse and practice the questions. No installation or account is required. The bank mixes hiring-manager and candidate experience; coding prompts are open-ended scenarios rather than company-specific take-home assignments.
+**[Open the practice website](https://engineering-interviews.synctune.it/)** to browse and practice the questions. No installation or account is required. The bank mixes hiring-manager and candidate experience; coding prompts are open-ended scenarios rather than company-specific take-home assignments.
 
 ## Contents
 
@@ -19,12 +19,12 @@ Practice explaining engineering decisions, not memorizing answer keys. Engineeri
 
 ## Quickstart
 
-Open the [website](https://mbianchidev.github.io/engineering-interviews/), select **Start Practicing**, choose **Easy**, and leave the topic filter empty. Start the round to see the first of ten questions and write a response.
+Open the [website](https://engineering-interviews.synctune.it/), select **Start Practicing**, choose **Easy**, and leave the topic filter empty. Start the round to see the first of ten questions and write a response.
 
 For local development, use **Node.js 26.12.1 (current stable), npm, and Git**, matching CI:
 
 ```bash
-git clone https://github.com/mbianchidev/engineering-interviews.git
+git clone https://github.com/synctune-edu/engineering-interviews.git
 cd engineering-interviews
 npm ci
 npm run dev
@@ -56,7 +56,7 @@ Leave all topics unselected to use the full bank. A topic filter must contain at
 
 Timed modes advance automatically when time runs out. Responses save when the text box loses focus or you move to the next question. Local storage must be available to retain responses, viewed-question IDs, and evaluations. Active rounds and timers do not survive a page reload, and the hosted and local sites do not share saved work.
 
-For hosting, `npm run build` creates `out/`. `DEPLOY_ENV=github-pages npm run build` selects the `/engineering-interviews` prefix; GitHub Actions selects it automatically. `npm start` is not a preview server for this static export. See [setup and deployment](SETUP.md) for the full workflow and [saved-work guidance](docs/practice.md#saved-work-and-resetting) before clearing data.
+For hosting, `npm run build` creates `out/`. Set `NEXT_PUBLIC_BASE_PATH=/engineering-interviews` to build for a sub-path; the Pages workflow sets the right value. `npm start` is not a preview server for this static export. See [setup and deployment](SETUP.md) for the full workflow and [saved-work guidance](docs/practice.md#saved-work-and-resetting) before clearing data.
 
 ## Features
 
@@ -86,7 +86,7 @@ Participation follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT
 
 ## Security
 
-Report vulnerabilities through the repository's enabled [private reporting channel](https://github.com/mbianchidev/engineering-interviews/security/advisories/new), not public issues. [SECURITY.md](SECURITY.md) covers supported versions, best-effort responses, and coordinated disclosure.
+Report vulnerabilities through the repository's enabled [private reporting channel](https://github.com/synctune-edu/engineering-interviews/security/advisories/new), not public issues. [SECURITY.md](SECURITY.md) covers supported versions, best-effort responses, and coordinated disclosure.
 
 ## License
 

@@ -1,6 +1,6 @@
 # Practice guide
 
-Open the [practice website](https://mbianchidev.github.io/engineering-interviews/) in a browser with JavaScript enabled. No account or installation is required. Questions intentionally have no answer keys, automated scoring, or code runner.
+Open the [practice website](https://engineering-interviews.synctune.it/) in a browser with JavaScript enabled. No account or installation is required. Questions intentionally have no answer keys, automated scoring, or code runner.
 
 ## Browse and write answers
 
@@ -8,7 +8,7 @@ Select **Browse Topics**, choose a topic, and expand a question. Write in **Your
 
 The topics cover engineering fundamentals, software engineering, system design, coding and problem solving, observability, SRE, and platform engineering. Coding prompts use reusable scenarios rather than reproducing company take-home assignments.
 
-[System Design](https://mbianchidev.github.io/engineering-interviews/topics/system-design) includes event ticketing, multi-carrier delivery tracking, e-commerce, a YouTube-style video service, live courier tracking, and recovering a multi-tenant API from an outage backlog. The e-commerce case includes a payment-timeout mock follow-up, the courier tracking case a holiday-peak lag follow-up, and the outage recovery case a noisy enterprise batch job follow-up; the video case starts with only a client, a video element, and PostgreSQL for you to enrich. Browse these cases directly, or combine them with other topics to meet the ten-question minimum for a practice round.
+[System Design](https://engineering-interviews.synctune.it/topics/system-design) includes event ticketing, multi-carrier delivery tracking, e-commerce, a YouTube-style video service, live courier tracking, and recovering a multi-tenant API from an outage backlog. The e-commerce case includes a payment-timeout mock follow-up, the courier tracking case a holiday-peak lag follow-up, and the outage recovery case a noisy enterprise batch job follow-up; the video case starts with only a client, a video element, and PostgreSQL for you to enrich. Browse these cases directly, or combine them with other topics to meet the ten-question minimum for a practice round.
 
 ## Practice a round
 
@@ -43,7 +43,7 @@ There is no backend, account, cross-device sync, or backup/export feature. Local
 - If a timer resets after a reload, start a new round. Only responses, viewed-question history, and submitted evaluations are saved.
 - If the website is blank, check that JavaScript is enabled. For local setup or static-host route issues, see the [developer guide](../SETUP.md).
 
-For reproducible non-sensitive bugs, use the repository's [issues](https://github.com/mbianchidev/engineering-interviews/issues). Do not include private interview responses or credentials in reports.
+For reproducible non-sensitive bugs, use the repository's [issues](https://github.com/synctune-edu/engineering-interviews/issues). Do not include private interview responses or credentials in reports.
 
 For accessibility barriers, follow [ACCESSIBILITY.md](../ACCESSIBILITY.md#report-an-accessibility-barrier), which also documents current limitations and the untimed Easy mode. Report vulnerabilities through the [private security process](../SECURITY.md), and conduct concerns through the [Code of Conduct](../CODE_OF_CONDUCT.md#reporting-an-issue).
 

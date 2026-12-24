@@ -1,6 +1,6 @@
 # Engineering Interview Practice
 
-Developer setup for the static Next.js [practice website](https://mbianchidev.github.io/engineering-interviews/). For practice modes, saved answers, self-evaluations, and troubleshooting, see the [user guide](docs/practice.md).
+Developer setup for the static Next.js [practice website](https://engineering-interviews.synctune.it/). For practice modes, saved answers, self-evaluations, and troubleshooting, see the [user guide](docs/practice.md).
 
 ## Run locally
 
@@ -9,7 +9,7 @@ Use Node.js 26.12.1 (current stable, pinned in `.node-version`) and npm.
 Validation and Pages jobs use GitHub-hosted x64 Linux runners via `ubuntu-latest`, following GitHub's supported default image rather than a fixed Ubuntu release. Both workflows load Node.js from `.node-version` so local development, validation, and deployment use the same release.
 
 ```bash
-git clone https://github.com/mbianchidev/engineering-interviews.git
+git clone https://github.com/synctune-edu/engineering-interviews.git
 cd engineering-interviews
 npm ci
 npm run dev
@@ -48,17 +48,17 @@ npm run build
 
 Production builds always create a static export in `out/`. Serve that directory with a static host that resolves extensionless routes to their `.html` files. `next start` is not a preview server for a static export.
 
-To reproduce the GitHub Pages asset prefix locally:
+To build for a sub-path, such as a `github.io` project site:
 
 ```bash
-DEPLOY_ENV=github-pages npm run build
+NEXT_PUBLIC_BASE_PATH=/engineering-interviews npm run build
 ```
 
-This exports links and assets under `/engineering-interviews`. GitHub Actions selects the same prefix automatically through `GITHUB_ACTIONS=true`.
+This exports links and assets under `/engineering-interviews`. Without it, everything is served from `/`, as on the custom domain. The Pages workflow takes the value from the repository's Pages settings.
 
 The [Pages workflow](.github/workflows/deploy.yml) publishes after changes reach `main`, or when manually dispatched. Draft pull requests do not deploy.
 
-In repository **Settings > Pages**, choose **GitHub Actions** as the build source. The website is available at [mbianchidev.github.io/engineering-interviews](https://mbianchidev.github.io/engineering-interviews/).
+In repository **Settings > Pages**, choose **GitHub Actions** as the build source and `engineering-interviews.synctune.it` as the custom domain. DNS is a `CNAME` record to `synctune-edu.github.io` in the `synctune.it` zone on Vercel DNS. The website is available at [engineering-interviews.synctune.it](https://engineering-interviews.synctune.it/).
 
 ## Stack and structure
 

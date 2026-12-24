@@ -1,6 +1,6 @@
 # Documentation
 
-Use the [practice website](https://mbianchidev.github.io/engineering-interviews/) to browse questions and rehearse answers.
+Use the [practice website](https://engineering-interviews.synctune.it/) to browse questions and rehearse answers.
 
 ## For people practicing
 
@@ -8,7 +8,7 @@ The [practice guide](practice.md) covers topic browsing, timed and untimed round
 
 ## Engineering challenges
 
-- [Retail observability](https://mbianchidev.github.io/engineering-interviews/topics/observability), under **OpenTelemetry**, is available in topic browsing and practice rounds.
+- [Retail observability](https://engineering-interviews.synctune.it/topics/observability), under **OpenTelemetry**, is available in topic browsing and practice rounds.
 
 ## For contributors
 
