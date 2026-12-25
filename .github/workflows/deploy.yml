@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - main
+    # The site publishes the question bank; other Markdown changes nothing on it.
+    paths:
+      - '**'
+      - '!**/*.md'
+      - 'legacy.md'
   workflow_dispatch:
 
 permissions:
