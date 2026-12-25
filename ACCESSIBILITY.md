@@ -35,6 +35,6 @@ The application requires JavaScript. Saving responses and progress requires avai
 
 ## Report an accessibility barrier
 
-Open a non-sensitive [GitHub issue](https://github.com/mbianchidev/engineering-interviews/issues), including the affected page/workflow, browser and operating system, assistive technology if relevant, reproduction steps, expected behavior, and what prevented access. Synthetic examples or redacted screenshots are useful; do not include private interview responses or credentials.
+Open a non-sensitive [GitHub issue](https://github.com/synctune-edu/engineering-interviews/issues), including the affected page/workflow, browser and operating system, assistive technology if relevant, reproduction steps, expected behavior, and what prevented access. Synthetic examples or redacted screenshots are useful; do not include private interview responses or credentials.
 
 For a security-sensitive problem, use [private vulnerability reporting](SECURITY.md#report-a-vulnerability-privately). For conduct concerns, use the [Code of Conduct reporting process](CODE_OF_CONDUCT.md#reporting-an-issue).

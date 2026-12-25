@@ -32,7 +32,7 @@ The community backport is temporary: upstream `braces@3.0.3` had no published fi
    npm run lint
    npm test
    npm run build
-   DEPLOY_ENV=github-pages npm run build
+   NEXT_PUBLIC_BASE_PATH=/engineering-interviews npm run build
    ```
 
 5. Require a clean full audit and passing checks before retiring the workaround. Do not substitute `npm audit --omit=dev` for the full audit. Update the backport note in `SETUP.md` and this TODO when the official fix is in place.

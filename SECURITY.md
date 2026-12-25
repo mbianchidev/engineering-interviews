@@ -8,7 +8,7 @@ When possible, confirm that an issue still affects the current `main` branch bef
 
 ## Report a vulnerability privately
 
-Use [GitHub private vulnerability reporting](https://github.com/mbianchidev/engineering-interviews/security/advisories/new), also available under **Security > Report a vulnerability** in this repository. Private vulnerability reporting is enabled.
+Use [GitHub private vulnerability reporting](https://github.com/synctune-edu/engineering-interviews/security/advisories/new), also available under **Security > Report a vulnerability** in this repository. Private vulnerability reporting is enabled.
 
 Do not publish vulnerability details in public issues, pull requests, or discussions before coordinated disclosure. Reports should include:
 
@@ -27,4 +27,4 @@ Keep details private while a fix is prepared. Once a fix is available, the maint
 
 ## Other reports
 
-Use [issues](https://github.com/mbianchidev/engineering-interviews/issues) for non-sensitive bugs and [accessibility barriers](ACCESSIBILITY.md#report-an-accessibility-barrier). For conduct reports, follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md#reporting-an-issue).
+Use [issues](https://github.com/synctune-edu/engineering-interviews/issues) for non-sensitive bugs and [accessibility barriers](ACCESSIBILITY.md#report-an-accessibility-barrier). For conduct reports, follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md#reporting-an-issue).

@@ -29,16 +29,17 @@ jobs:
           cache: 'npm'
 
       - name: Setup Pages
+        id: pages
         uses: actions/configure-pages@v6
-        with:
-          static_site_generator: next
-          generator_config_file: ./next.config.ts
 
       - name: Install dependencies
         run: npm ci --prefer-offline
 
       - name: Build with Next.js
         run: npm run build
+        env:
+          # Empty on the custom domain, /<repository> on *.github.io.
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
